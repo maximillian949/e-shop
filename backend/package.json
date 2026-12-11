@@ -1,0 +1,21 @@
+{
+  "name": "e-shop",
+  "version": "1.0.0",
+  "description": "backend for the eshop",
+  "license": "ISC",
+  "author": "Maximillian",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "body-parser": "^2.4.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.12.3",
+    "morgan": "^1.12.1",
+    "nodemon": "^3.1.14"
+  }
+}
